@@ -57,7 +57,7 @@ DATABASES = {
 		'ENGINE': 'django.db.backends.postgresql',
 		'NAME': 'alpha_centauri2',
 		'USER': 'postgres',
-		'PASSWORD': 'postgres',
+		'PASSWORD': '5505',
 		'HOST': 'localhost',
 		'PORT': '5432'
 	}

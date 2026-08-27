@@ -1,7 +1,35 @@
+# ---- Environment / IDE ----
 .venv
-.idea
-*.sqlite3
-*.env
+venv/
+env/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+__pycache__
+*.pyc
+*.pyo
+*.pyd
 
-# Egnoree ol migrations/0** initial.py :)
+# ---- Environment / secrets ----
+*.env
+.env
+
+# ---- Databases ----
+*.sqlite3
+*.db
+
+# ---- Python / Django ----
+*.log
+/media/
+/staticfiles/
+/static/collectstatic/
+
+# Existing project-specific rule: ignore 0** migration files
 **/**/**0**.py
+
+# ---- Testing / tooling ----
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
